@@ -1,3 +1,4 @@
 node_modules
 .env
+serviceAccountkey.json
 serviceAccountkey.json.json
